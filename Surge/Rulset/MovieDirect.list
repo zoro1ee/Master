@@ -5,6 +5,15 @@
 # 说明: XPTV 规则模块与 XPTV 的 list 已全部并入本文件，两处均可停用/删除。
 #       规则集内不带策略；与 MovieProxy 冲突的域名以代理段为准（不进本文件）。
 
+# ── 红果短剧（第三方客户端 hongguo-drama / hongguoTV）直连 ──
+# 视频CDN + 匿名设备注册；字节系CDN走境外出口会超时/403。
+# 注意：vod.snssdk.com / is.snssdk.com 必须早于 TikTok.list 的 snssdk.com 命中，本集须排在 TikTok 之前。
+DOMAIN-SUFFIX,dramaboxdb.com
+DOMAIN-SUFFIX,qznovelvod.com
+DOMAIN-SUFFIX,vod.snssdk.com
+DOMAIN-SUFFIX,log5-applog-lf.fqnovel.com
+DOMAIN-SUFFIX,is.snssdk.com
+
 DOMAIN-SUFFIX,wogg.one
 DOMAIN-SUFFIX,wogg.xyz
 DOMAIN-SUFFIX,wogg.net
