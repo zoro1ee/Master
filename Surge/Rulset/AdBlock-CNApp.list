@@ -26,6 +26,10 @@ DOMAIN-SUFFIX,v6-reading-ad.qznovelvod.com,REJECT
 DOMAIN-SUFFIX,v9-reading-ad.qznovelvod.com,REJECT
 DOMAIN-SUFFIX,v96-reading-ad.qznovelvod.com,REJECT
 
+# 2026-12-19: 抓到 v3-reading-ad 漏网（v3 不在上面旧清单里；MovieDirect 的 .qznovelvod.com DIRECT 会把没被前序 REJECT 的广告视频放行）
+# 用 KEYWORD 覆盖全部 v{N}-*-reading-ad.qznovelvod.com（正片是 -reading-video，不命中）
+DOMAIN-KEYWORD,reading-ad.qznovelvod.com,REJECT
+
 # ---- 字节 / 穿山甲广告 SDK (25 条) ----
 DOMAIN-SUFFIX,activity-ag.awemeughun.com,REJECT
 DOMAIN-SUFFIX,ad.toutiao.com,REJECT
@@ -46,6 +50,7 @@ DOMAIN-SUFFIX,p9-ad-sign.byteimg.com,REJECT
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
 DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
 DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com,REJECT
+DOMAIN-SUFFIX,sf16-static.i18n-pglstatp.com,REJECT
 DOMAIN-SUFFIX,tnc0-aliec2.zijieapi.com,REJECT
 DOMAIN-SUFFIX,tnc0-alisc1.zijieapi.com,REJECT
 DOMAIN-SUFFIX,tnc3-aliec2.zijieapi.com,REJECT
