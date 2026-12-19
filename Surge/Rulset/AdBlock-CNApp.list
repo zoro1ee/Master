@@ -121,3 +121,5 @@ DOMAIN,tracker.kugou.com
 DOMAIN,trackercdnbj.kugou.com
 DOMAIN-KEYWORD,umeng
 URL-REGEX,^https?:\/\/\w+\.gdt\.qq\.com
+
+DOMAIN,vas-lf-x.snssdk.com,REJECT
